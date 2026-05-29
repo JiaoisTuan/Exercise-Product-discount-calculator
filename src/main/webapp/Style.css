@@ -1,0 +1,22 @@
+body{
+    box-sizing: border-box;
+    margin: auto;
+    background-color: antiquewhite;
+}
+input{
+    display: inline-block;
+}
+#from-calc{
+    background-color: darkgray;
+    border: black solid 1px;
+    margin: 30px;
+    text-align: center;
+    padding: 15px;
+}
+#submit{
+    color: aqua;
+}
+#submit:hover{
+    color: darkred;
+
+}
